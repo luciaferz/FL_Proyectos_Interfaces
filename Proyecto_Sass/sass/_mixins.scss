@@ -1,0 +1,11 @@
+@use "variables" as vars;
+
+@mixin card($radius: 0.75rem) {
+  overflow: hidden;
+  border-radius: $radius;
+  background: vars.color("white");
+  box-shadow: 0 0.4rem 1.25rem rgba(23, 55, 79, 0.1);
+}
+@mixin heading-size($min, $preferred, $max) {
+  font-size: clamp($min, $preferred, $max);
+}

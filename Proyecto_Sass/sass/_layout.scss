@@ -1,0 +1,225 @@
+﻿@use "variables" as vars;
+@use "mixins" as mix;
+
+.site-header {
+  position: sticky;
+  z-index: 1000;
+  top: 0;
+  padding: 1.25rem 4%;
+  background: vars.color("navy");
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+.header-container {
+  display: flex;
+  width: 100%;
+  max-width: vars.$container-width;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+}
+.brand-container {
+  display: flex;
+  max-width: 100%;
+  align-items: center;
+  gap: 1.25rem;
+  color: vars.color("cream");
+  text-decoration: none;
+}
+.brand-logo-box {
+  display: flex;
+  width: 3rem;
+  height: 3rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  border-radius: 0.25rem;
+  background: vars.color("white");
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+.brand-title {
+  min-width: 0;
+  color: vars.color("cream");
+  font-family: vars.$font-display;
+  font-size: 1.5rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.main-nav {
+  display: flex;
+  gap: 3rem;
+}
+.nav-link {
+  color: rgba(255, 255, 255, 0.9);
+  font-family: vars.$font-display;
+  font-size: 1.625rem;
+  text-decoration: none;
+  &:hover,
+  &.active {
+    padding-bottom: 2px;
+    border-bottom: 2px solid vars.color("white");
+    color: vars.color("white");
+  }
+}
+main {
+  width: 100%;
+  max-width: vars.$container-width;
+  flex: 1;
+  margin: 0 auto;
+  padding: 3rem 3.5rem 5rem;
+}
+.page-badge-section {
+  margin-bottom: 4rem;
+}
+.section-number-title,
+.section-heading-burgundy,
+.facility-title {
+  font-family: vars.$font-display;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.section-number-title {
+  @include mix.heading-size(2.125rem, 3.2vw, 2.75rem);
+  margin-bottom: 1rem;
+  color: vars.color("navy");
+}
+.section-heading-burgundy {
+  @include mix.heading-size(2.125rem, 3.2vw, 2.75rem);
+  margin-bottom: 1.75rem;
+  color: vars.color("burgundy");
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.section-subtitle {
+  margin-top: 0.25rem;
+  color: vars.color("blue");
+  font-family: vars.$font-display;
+  font-size: 1.75rem;
+  line-height: 1.4;
+}
+.facility-title {
+  margin-bottom: 0.85rem;
+  color: vars.color("steel");
+  font-size: 2.25rem;
+}
+.highlight-text {
+  color: vars.color("blue");
+}
+
+// Mixins compartido para superficies con imagen o mapa.
+@mixin raised-surface {
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+.image-card {
+  @include raised-surface;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background: vars.color("white");
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+.two-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 3.5rem;
+  margin-bottom: 4.5rem;
+}
+.cta-container {
+  display: flex;
+  justify-content: flex-end;
+  margin: 4.5rem 0 1.5rem;
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.95rem 2.5rem;
+  border-radius: 6px;
+  background: vars.color("navy");
+  box-shadow: 0 4px 10px rgba(29, 66, 94, 0.2);
+  color: vars.color("white");
+  font-family: vars.$font-display;
+  font-size: 1.75rem;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.site-footer {
+  margin-top: auto;
+  padding: 1.75rem 4%;
+  background: vars.color("navy");
+}
+.footer-container {
+  max-width: vars.$container-width;
+  margin: 0 auto;
+}
+.footer-container p {
+  color: vars.color("cream");
+  font-family: vars.$font-display;
+  font-size: 1.125rem;
+}
+
+@media (max-width: vars.$breakpoint-tablet) {
+  .header-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .two-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+  .section-number-title,
+  .section-heading-burgundy {
+    font-size: 2.125rem;
+  }
+  .facility-title {
+    font-size: 1.75rem;
+  }
+  .section-subtitle {
+    font-size: 1.375rem;
+  }
+  .btn-primary {
+    font-size: 1.375rem;
+  }
+  .cta-container {
+    justify-content: center;
+  }
+}
+@media (max-width: vars.$breakpoint-mobile) {
+  .site-header {
+    padding-block: 1rem;
+  }
+  .brand-container {
+    gap: 0.75rem;
+  }
+  .brand-title {
+    font-size: clamp(1rem, 4.8vw, 1.25rem);
+  }
+  .main-nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+  .nav-link {
+    font-size: clamp(1.1rem, 5.5vw, 1.375rem);
+  }
+  main {
+    padding: 2rem clamp(1rem, 5vw, 1.5rem) 3.5rem;
+  }
+  .btn-primary {
+    max-width: 100%;
+    padding-inline: clamp(1rem, 6vw, 1.75rem);
+    text-align: center;
+  }
+}

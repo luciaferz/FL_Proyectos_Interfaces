@@ -1,0 +1,25 @@
+@use "sass:map";
+$colors: (
+  "navy": #234a68,
+  "burgundy": #a33e3e,
+  "blue": #1272a8,
+  "steel": #6aa1c2,
+  "cream": #f7f4ee,
+  "page": #e8f1f5,
+  "ink": #1e2428,
+  "white": #ffffff,
+);
+
+@function color($name) {
+  @if map.has-key($colors, $name) {
+    @return map.get($colors, $name);
+  } @else {
+    @error "El color '#{$name}' no existe en el mapa $colors.";
+  }
+}
+
+$container-width: 112.5rem;
+$font-body: "Gravidis", "Inter", Arial, sans-serif;
+$font-display: "Beau", Georgia, serif;
+$breakpoint-tablet: 59.375rem;
+$breakpoint-mobile: 37.5rem;

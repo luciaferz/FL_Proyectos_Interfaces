@@ -1,0 +1,152 @@
+﻿@use "variables" as vars;
+@use "layout" as layout;
+
+.centro-section .image-card img,
+.servicios-entorno-section .image-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.centro-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1rem 0;
+  list-style: none;
+}
+.centro-list li {
+  position: relative;
+  padding-left: 1.5rem;
+}
+.centro-list li::before {
+  position: absolute;
+  left: 0;
+  color: vars.color("burgundy");
+  content: "•";
+}
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+.contact-link {
+  color: vars.color("blue");
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+}
+.contact-info p .contact-link {
+  color: vars.color("ink");
+}
+.contact-label,
+.transport-title,
+.transport-subhead {
+  color: vars.color("blue");
+}
+.map-card {
+  @include layout.raised-surface;
+  width: 100%;
+  height: clamp(16rem, 35vw, 23.75rem);
+  overflow: hidden;
+  background: vars.color("white");
+}
+.map-card iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.localizacion-section .two-columns {
+  align-items: center;
+}
+.instalaciones-section .facility-title {
+  color: #234a68;
+}
+.transport-section {
+  margin-top: 2rem;
+}
+.transport-title {
+  margin-bottom: 0.75rem;
+}
+.transport-subhead {
+  margin-top: 0.75rem;
+}
+.instalaciones-section {
+  margin-top: 4.5rem;
+}
+// En escritorio, la primera fila combina la descripción y el coworking;
+// la segunda fila coloca la entrada y el aula de informática lado a lado.
+.instalaciones-grid {
+  display: grid;
+  // minmax(0, 1fr) permite que las columnas se encojan sin desbordarse
+  // por textos largos o imágenes anchas.
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas:
+    "description coworking"
+    "entrada informatica";
+  // Alinea cada bloque al inicio de su celda y separa filas y columnas.
+  align-items: start;
+  column-gap: 4.5rem;
+  row-gap: 2.75rem;
+  margin-top: 2rem;
+}
+// La explicación ocupa su área y apila los párrafos verticalmente.
+.instalaciones-description {
+  display: flex;
+  min-width: 0;
+  grid-area: description;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+// Las tarjetas pueden encogerse dentro de la cuadrícula sin invadir
+// las celdas vecinas.
+.facility-card {
+  min-width: 0;
+  align-self: start;
+}
+.facility-card h3 {
+  color: vars.color("navy");
+}
+.facility-coworking {
+  grid-area: coworking;
+}
+.facility-entrada {
+  grid-area: entrada;
+}
+.facility-informatica {
+  grid-area: informatica;
+}
+// Las imágenes ocupan el ancho de su tarjeta y conservan su proporción.
+.facility-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  background: transparent;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+// Entrada e informática comparten una proporción horizontal uniforme;
+// coworking conserva la proporción propia de su imagen.
+.facility-entrada .facility-title,
+.facility-informatica .facility-title {
+  min-height: 1.3em;
+  margin-bottom: 0.35em;
+}
+.facility-entrada .facility-img,
+.facility-informatica .facility-img {
+  aspect-ratio: 2.2 / 1;
+  object-fit: cover;
+}
+// En tablet y móvil, los bloques se apilan en una columna y mantienen
+// el orden: descripción, entrada, informática y coworking.
+@media (max-width: vars.$breakpoint-tablet) {
+  .instalaciones-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "description"
+      "entrada"
+      "informatica"
+      "coworking";
+    row-gap: 2.5rem;
+  }
+}

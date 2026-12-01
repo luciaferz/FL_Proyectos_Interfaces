@@ -1,0 +1,104 @@
+@use "variables" as vars;
+@use "mixins" as mix;
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.favicon-section {
+  margin-top: 4.5rem;
+}
+.favicon-visual-col {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  flex-direction: column;
+  gap: 3rem;
+}
+.favicon-large-card {
+  @include mix.card(36px);
+  display: flex;
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 1 / 1;
+  align-items: center;
+  justify-content: center;
+  padding: 3.5rem;
+  background: vars.color("cream");
+  img {
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+  }
+}
+.favicon-sizes-row {
+  display: flex;
+  width: 100%;
+  max-width: 480px;
+  min-width: 0;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2.5rem;
+}
+.favicon-size-box {
+  @include mix.card(18px);
+  display: flex;
+  flex: 0 1 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.15rem;
+  background: vars.color("cream");
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+$preview-sizes: (
+  "lg": 7.5rem,
+  "md": 5.25rem,
+  "sm": 3.75rem,
+);
+@each $name, $size in $preview-sizes {
+  .box-#{$name} {
+    width: $size;
+    height: $size;
+  }
+}
+.favicon-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.favicon-detail-item h3 {
+  margin-bottom: 0.5rem;
+  color: vars.color("navy");
+  font-family: vars.$font-display;
+  font-size: 2.25rem;
+  font-weight: 400;
+  line-height: 1.3;
+}
+.favicon-summary {
+  margin-top: 0.75rem;
+}
+@media (max-width: vars.$breakpoint-mobile) {
+  .favicon-sizes-row {
+    gap: 0.75rem;
+  }
+  .favicon-size-box {
+    padding: 0.5rem;
+  }
+  .box-lg {
+    width: clamp(5rem, 21vw, 7.8125rem);
+    height: clamp(5rem, 21vw, 7.8125rem);
+  }
+  .box-md {
+    width: clamp(3.5rem, 14vw, 5.3125rem);
+    height: clamp(3.5rem, 14vw, 5.3125rem);
+  }
+  .box-sm {
+    width: clamp(2.5rem, 10vw, 3.75rem);
+    height: clamp(2.5rem, 10vw, 3.75rem);
+  }
+}

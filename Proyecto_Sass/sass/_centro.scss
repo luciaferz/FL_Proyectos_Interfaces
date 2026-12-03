@@ -1,12 +1,6 @@
 ﻿@use "variables" as vars;
 @use "layout" as layout;
 
-.centro-section .image-card img,
-.servicios-entorno-section .image-card img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
 .centro-list {
   display: flex;
   flex-direction: column;
@@ -59,9 +53,6 @@
 .localizacion-section .two-columns {
   align-items: center;
 }
-.instalaciones-section .facility-title {
-  color: #234a68;
-}
 .transport-section {
   margin-top: 2rem;
 }
@@ -70,6 +61,19 @@
 }
 .transport-subhead {
   margin-top: 0.75rem;
+}
+.transport-subhead--spaced {
+  margin-top: 0.5rem;
+}
+.services-intro,
+.services-list {
+  margin-top: 0.75rem;
+}
+.entorno-paragraph {
+  margin-top: 1rem;
+}
+.entorno-image-card {
+  margin-top: 1.5rem;
 }
 .instalaciones-section {
   margin-top: 4.5rem;
@@ -103,9 +107,6 @@
 .facility-card {
   min-width: 0;
   align-self: start;
-}
-.facility-card h3 {
-  color: vars.color("navy");
 }
 .facility-coworking {
   grid-area: coworking;

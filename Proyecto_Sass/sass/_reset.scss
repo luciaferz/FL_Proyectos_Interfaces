@@ -51,6 +51,7 @@ a {
 }
 img {
   max-width: 100%;
+  border-radius: 0.75rem;
 }
 ::selection {
   background: vars.color("burgundy");

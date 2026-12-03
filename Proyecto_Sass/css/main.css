@@ -1,26 +1,27 @@
-@charset "UTF-8";
-@font-face {
+﻿@font-face {
   font-family: "Beau";
   src: url("../fonts/BeauRegular-0nLo.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
-  font-display: swap;
+  font-display: swap
 }
+
 @font-face {
   font-family: "Gravidis";
   src: url("../fonts/GradvisRegular-lxoyd.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
-  font-display: swap;
+  font-display: swap
 }
+
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+  box-sizing: border-box
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: smooth
 }
 
 body {
@@ -32,7 +33,7 @@ body {
   font-family: "Gravidis", "Inter", Arial, sans-serif;
   font-size: 1.125rem;
   font-weight: 400;
-  line-height: 1.6;
+  line-height: 1.6
 }
 
 p,
@@ -44,20 +45,21 @@ div {
   font-family: "Gravidis", "Inter", Arial, sans-serif;
   font-size: 1.125rem;
   font-weight: 400;
-  line-height: 1.65;
+  line-height: 1.65
 }
 
 a {
-  text-decoration: none;
+  text-decoration: none
 }
 
 img {
   max-width: 100%;
+  border-radius: .75rem
 }
 
 ::selection {
   background: #a33e3e;
-  color: #ffffff;
+  color: #fff
 }
 
 .site-header {
@@ -66,7 +68,7 @@ img {
   top: 0;
   padding: 1.25rem 4%;
   background: #234a68;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .12)
 }
 
 .header-container {
@@ -75,7 +77,7 @@ img {
   max-width: 112.5rem;
   align-items: center;
   justify-content: space-between;
-  margin: 0 auto;
+  margin: 0 auto
 }
 
 .brand-container {
@@ -84,7 +86,7 @@ img {
   align-items: center;
   gap: 1.25rem;
   color: #f7f4ee;
-  text-decoration: none;
+  text-decoration: none
 }
 
 .brand-logo-box {
@@ -94,14 +96,15 @@ img {
   flex: 0 0 auto;
   align-items: center;
   justify-content: center;
-  padding: 0.25rem;
-  border-radius: 0.25rem;
-  background: #ffffff;
+  padding: .25rem;
+  border-radius: .25rem;
+  background: #fff
 }
+
 .brand-logo-box img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: contain
 }
 
 .brand-title {
@@ -109,25 +112,27 @@ img {
   color: #f7f4ee;
   font-family: "Beau", Georgia, serif;
   font-size: 1.5rem;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+  letter-spacing: .03em;
+  text-transform: uppercase
 }
 
 .main-nav {
   display: flex;
-  gap: 3rem;
+  gap: 3rem
 }
 
 .nav-link {
-  color: rgba(255, 255, 255, 0.9);
+  color: rgba(255, 255, 255, .9);
   font-family: "Beau", Georgia, serif;
   font-size: 1.625rem;
-  text-decoration: none;
+  text-decoration: none
 }
-.nav-link:hover, .nav-link.active {
+
+.nav-link:hover,
+.nav-link.active {
   padding-bottom: 2px;
-  border-bottom: 2px solid #ffffff;
-  color: #ffffff;
+  border-bottom: 2px solid #fff;
+  color: #fff
 }
 
 main {
@@ -135,11 +140,11 @@ main {
   max-width: 112.5rem;
   flex: 1;
   margin: 0 auto;
-  padding: 3rem 3.5rem 5rem;
+  padding: 3rem 3.5rem 5rem
 }
 
 .page-badge-section {
-  margin-bottom: 4rem;
+  margin-bottom: 4rem
 }
 
 .section-number-title,
@@ -147,53 +152,54 @@ main {
 .facility-title {
   font-family: "Beau", Georgia, serif;
   font-weight: 400;
-  line-height: 1.2;
+  line-height: 1.2
 }
 
 .section-number-title {
   font-size: clamp(2.125rem, 3.2vw, 2.75rem);
   margin-bottom: 1rem;
-  color: #234a68;
+  color: #234a68
 }
 
 .section-heading-burgundy {
   font-size: clamp(2.125rem, 3.2vw, 2.75rem);
   margin-bottom: 1.75rem;
   color: #a33e3e;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+  letter-spacing: .03em;
+  text-transform: uppercase
 }
 
 .section-subtitle {
-  margin-top: 0.25rem;
+  margin-top: .25rem;
   color: #1272a8;
   font-family: "Beau", Georgia, serif;
   font-size: 1.75rem;
-  line-height: 1.4;
+  line-height: 1.4
 }
 
 .facility-title {
-  margin-bottom: 0.85rem;
-  color: #6aa1c2;
-  font-size: 2.25rem;
+  margin-bottom: .85rem;
+  color: #234a68;
+  font-size: 2.25rem
 }
 
 .highlight-text {
-  color: #1272a8;
+  color: #1272a8
 }
 
 .image-card {
-  border-radius: 0.75rem;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border-radius: .75rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .08);
   width: 100%;
   min-width: 0;
   overflow: hidden;
-  background: #ffffff;
+  background: #fff
 }
+
 .image-card img {
   display: block;
   width: 100%;
-  height: auto;
+  height: auto
 }
 
 .two-columns {
@@ -201,110 +207,128 @@ main {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
   gap: 3.5rem;
-  margin-bottom: 4.5rem;
+  margin-bottom: 4.5rem
 }
 
 .cta-container {
   display: flex;
   justify-content: flex-end;
-  margin: 4.5rem 0 1.5rem;
+  margin: 4.5rem 0 1.5rem
 }
 
 .btn-primary {
   display: inline-flex;
   align-items: center;
-  gap: 0.85rem;
-  padding: 0.95rem 2.5rem;
+  gap: .85rem;
+  padding: .95rem 2.5rem;
   border-radius: 6px;
   background: #234a68;
-  box-shadow: 0 4px 10px rgba(29, 66, 94, 0.2);
-  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(29, 66, 94, .2);
+  color: #fff;
   font-family: "Beau", Georgia, serif;
   font-size: 1.75rem;
-  letter-spacing: 0.03em;
+  letter-spacing: .03em;
   text-decoration: none;
-  text-transform: uppercase;
+  text-transform: uppercase
 }
 
 .site-footer {
   margin-top: auto;
   padding: 1.75rem 4%;
-  background: #234a68;
+  background: #234a68
 }
 
 .footer-container {
   max-width: 112.5rem;
-  margin: 0 auto;
+  margin: 0 auto
 }
 
 .footer-container p {
   color: #f7f4ee;
   font-family: "Beau", Georgia, serif;
-  font-size: 1.125rem;
+  font-size: 1.125rem
 }
 
-@media (max-width: 59.375rem) {
+@media(max-width: 59.375rem) {
   .header-container {
     flex-direction: column;
     align-items: flex-start;
-    gap: 1rem;
+    gap: 1rem
   }
+
   .two-columns {
     grid-template-columns: minmax(0, 1fr);
-    gap: 2.5rem;
+    gap: 2.5rem
   }
+
   .section-number-title,
   .section-heading-burgundy {
-    font-size: 2.125rem;
+    font-size: 2.125rem
   }
+
   .facility-title {
-    font-size: 1.75rem;
+    font-size: 1.75rem
   }
+
   .section-subtitle {
-    font-size: 1.375rem;
+    font-size: 1.375rem
   }
+
   .btn-primary {
-    font-size: 1.375rem;
+    font-size: 1.375rem
   }
+
   .cta-container {
-    justify-content: center;
+    justify-content: center
   }
 }
-@media (max-width: 37.5rem) {
+
+@media(max-width: 37.5rem) {
   .site-header {
-    padding-block: 1rem;
+    padding-block: 1rem
   }
+
   .brand-container {
-    gap: 0.75rem;
+    gap: .75rem
   }
+
   .brand-title {
-    font-size: clamp(1rem, 4.8vw, 1.25rem);
+    font-size: clamp(1rem, 4.8vw, 1.25rem)
   }
+
   .main-nav {
     width: 100%;
     justify-content: space-between;
-    gap: 0.75rem;
+    gap: .75rem
   }
+
   .nav-link {
-    font-size: clamp(1.1rem, 5.5vw, 1.375rem);
+    font-size: clamp(1.1rem, 5.5vw, 1.375rem)
   }
+
   main {
-    padding: 2rem clamp(1rem, 5vw, 1.5rem) 3.5rem;
+    padding: 2rem clamp(1rem, 5vw, 1.5rem) 3.5rem
   }
+
   .btn-primary {
     max-width: 100%;
     padding-inline: clamp(1rem, 6vw, 1.75rem);
-    text-align: center;
+    text-align: center
   }
 }
+
 .about-text {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 1.5rem
 }
 
 .favicon-section {
-  margin-top: 4.5rem;
+  margin-top: 4.5rem
+}
+
+.favicon-heading {
+  margin-bottom: 1.5rem
 }
 
 .favicon-visual-col {
@@ -312,14 +336,14 @@ main {
   min-width: 0;
   align-items: center;
   flex-direction: column;
-  gap: 3rem;
+  gap: 3rem
 }
 
 .favicon-large-card {
   overflow: hidden;
   border-radius: 36px;
-  background: #ffffff;
-  box-shadow: 0 0.4rem 1.25rem rgba(23, 55, 79, 0.1);
+  background: #fff;
+  box-shadow: 0 .4rem 1.25rem rgba(23, 55, 79, .1);
   display: flex;
   width: 100%;
   max-width: 480px;
@@ -327,12 +351,13 @@ main {
   align-items: center;
   justify-content: center;
   padding: 3.5rem;
-  background: #f7f4ee;
+  background: #f7f4ee
 }
+
 .favicon-large-card img {
   width: 85%;
   height: 85%;
-  object-fit: contain;
+  object-fit: contain
 }
 
 .favicon-sizes-row {
@@ -342,170 +367,182 @@ main {
   min-width: 0;
   align-items: flex-end;
   justify-content: center;
-  gap: 2.5rem;
+  gap: 2.5rem
 }
 
 .favicon-size-box {
   overflow: hidden;
   border-radius: 18px;
-  background: #ffffff;
-  box-shadow: 0 0.4rem 1.25rem rgba(23, 55, 79, 0.1);
+  background: #fff;
+  box-shadow: 0 .4rem 1.25rem rgba(23, 55, 79, .1);
   display: flex;
   flex: 0 1 auto;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   padding: 1.15rem;
-  background: #f7f4ee;
+  background: #f7f4ee
 }
+
 .favicon-size-box img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: contain
 }
 
 .box-lg {
   width: 7.5rem;
-  height: 7.5rem;
+  height: 7.5rem
 }
 
 .box-md {
   width: 5.25rem;
-  height: 5.25rem;
+  height: 5.25rem
 }
 
 .box-sm {
   width: 3.75rem;
-  height: 3.75rem;
+  height: 3.75rem
 }
 
 .favicon-details {
   display: flex;
   flex-direction: column;
-  gap: 2rem;
+  gap: 2rem
 }
 
 .favicon-detail-item h3 {
-  margin-bottom: 0.5rem;
+  margin-bottom: .5rem;
   color: #234a68;
   font-family: "Beau", Georgia, serif;
   font-size: 2.25rem;
   font-weight: 400;
-  line-height: 1.3;
+  line-height: 1.3
 }
 
 .favicon-summary {
-  margin-top: 0.75rem;
+  margin-top: .75rem
 }
 
-@media (max-width: 37.5rem) {
+@media(max-width: 37.5rem) {
   .favicon-sizes-row {
-    gap: 0.75rem;
+    gap: .75rem
   }
+
   .favicon-size-box {
-    padding: 0.5rem;
+    padding: .5rem
   }
+
   .box-lg {
     width: clamp(5rem, 21vw, 7.8125rem);
-    height: clamp(5rem, 21vw, 7.8125rem);
+    height: clamp(5rem, 21vw, 7.8125rem)
   }
+
   .box-md {
     width: clamp(3.5rem, 14vw, 5.3125rem);
-    height: clamp(3.5rem, 14vw, 5.3125rem);
+    height: clamp(3.5rem, 14vw, 5.3125rem)
   }
+
   .box-sm {
     width: clamp(2.5rem, 10vw, 3.75rem);
-    height: clamp(2.5rem, 10vw, 3.75rem);
+    height: clamp(2.5rem, 10vw, 3.75rem)
   }
-}
-.centro-section .image-card img,
-.servicios-entorno-section .image-card img {
-  display: block;
-  width: 100%;
-  height: auto;
 }
 
 .centro-list {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: .75rem;
   margin: 1rem 0;
-  list-style: none;
+  list-style: none
 }
 
 .centro-list li {
   position: relative;
-  padding-left: 1.5rem;
+  padding-left: 1.5rem
 }
 
 .centro-list li::before {
   position: absolute;
   left: 0;
   color: #a33e3e;
-  content: "•";
+  content: "•"
 }
 
 .contact-info {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
-  margin-bottom: 2rem;
+  gap: .75rem;
+  margin-bottom: 2rem
 }
 
 .contact-link {
   color: #1272a8;
   overflow-wrap: anywhere;
-  text-decoration: underline;
+  text-decoration: underline
 }
 
 .contact-info p .contact-link {
-  color: #1e2428;
+  color: #1e2428
 }
 
 .contact-label,
 .transport-title,
 .transport-subhead {
-  color: #1272a8;
+  color: #1272a8
 }
 
 .map-card {
-  border-radius: 0.75rem;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border-radius: .75rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .08);
   width: 100%;
   height: clamp(16rem, 35vw, 23.75rem);
   overflow: hidden;
-  background: #ffffff;
+  background: #fff
 }
 
 .map-card iframe {
   display: block;
   width: 100%;
   height: 100%;
-  border: 0;
+  border: 0
 }
 
 .localizacion-section .two-columns {
-  align-items: center;
-}
-
-.instalaciones-section .facility-title {
-  color: #234a68;
+  align-items: center
 }
 
 .transport-section {
-  margin-top: 2rem;
+  margin-top: 2rem
 }
 
 .transport-title {
-  margin-bottom: 0.75rem;
+  margin-bottom: .75rem
 }
 
 .transport-subhead {
-  margin-top: 0.75rem;
+  margin-top: .75rem
+}
+
+.transport-subhead--spaced {
+  margin-top: .5rem
+}
+
+.services-intro,
+.services-list {
+  margin-top: .75rem
+}
+
+.entorno-paragraph {
+  margin-top: 1rem
+}
+
+.entorno-image-card {
+  margin-top: 1.5rem
 }
 
 .instalaciones-section {
-  margin-top: 4.5rem;
+  margin-top: 4.5rem
 }
 
 .instalaciones-grid {
@@ -515,7 +552,7 @@ main {
   align-items: start;
   column-gap: 4.5rem;
   row-gap: 2.75rem;
-  margin-top: 2rem;
+  margin-top: 2rem
 }
 
 .instalaciones-description {
@@ -523,28 +560,24 @@ main {
   min-width: 0;
   grid-area: description;
   flex-direction: column;
-  gap: 2.25rem;
+  gap: 2.25rem
 }
 
 .facility-card {
   min-width: 0;
-  align-self: start;
-}
-
-.facility-card h3 {
-  color: #234a68;
+  align-self: start
 }
 
 .facility-coworking {
-  grid-area: coworking;
+  grid-area: coworking
 }
 
 .facility-entrada {
-  grid-area: entrada;
+  grid-area: entrada
 }
 
 .facility-informatica {
-  grid-area: informatica;
+  grid-area: informatica
 }
 
 .facility-img {
@@ -552,40 +585,41 @@ main {
   width: 100%;
   max-width: 100%;
   height: auto;
-  background: transparent;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  background: rgba(0, 0, 0, 0);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .08)
 }
 
 .facility-entrada .facility-title,
 .facility-informatica .facility-title {
   min-height: 1.3em;
-  margin-bottom: 0.35em;
+  margin-bottom: .35em
 }
 
 .facility-entrada .facility-img,
 .facility-informatica .facility-img {
   aspect-ratio: 2.2/1;
-  object-fit: cover;
+  object-fit: cover
 }
 
-@media (max-width: 59.375rem) {
+@media(max-width: 59.375rem) {
   .instalaciones-grid {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "description" "entrada" "informatica" "coworking";
-    row-gap: 2.5rem;
+    row-gap: 2.5rem
   }
 }
+
 .estudios-section {
   display: flex;
   flex-direction: column;
-  gap: 4.5rem;
+  gap: 4.5rem
 }
 
 .periodismo-grid,
 .modules-container {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 4rem;
+  gap: 4rem
 }
 
 .course-column h3,
@@ -597,13 +631,13 @@ main {
   font-family: "Beau", Georgia, serif;
   font-size: 2.25rem;
   font-weight: 400;
-  line-height: 1.3;
+  line-height: 1.3
 }
 
 .project-section-title {
   margin-top: 1.25rem;
-  margin-bottom: 0.75rem;
-  font-size: 1.75rem;
+  margin-bottom: .75rem;
+  font-size: 1.75rem
 }
 
 .project-title-link {
@@ -611,10 +645,11 @@ main {
   font-family: "Beau", Georgia, serif;
   font-size: 2.25rem;
   text-decoration: underline;
-  transition: color 0.2s ease;
+  transition: color .2s ease
 }
+
 .project-title-link:hover {
-  color: #a33e3e;
+  color: #a33e3e
 }
 
 .periodismo-col ul,
@@ -622,15 +657,15 @@ main {
 .project-info ul {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
-  list-style: none;
+  gap: .75rem;
+  list-style: none
 }
 
 .periodismo-col li,
 .periodismo-col-list li,
 .project-info li {
   position: relative;
-  padding-left: 1.5rem;
+  padding-left: 1.5rem
 }
 
 .periodismo-col li::before,
@@ -639,31 +674,31 @@ main {
   position: absolute;
   left: 0;
   color: #1e2428;
-  content: "•";
+  content: "•"
 }
 
 .daw-section {
-  margin-top: 1.5rem;
+  margin-top: 1.5rem
 }
 
 .modules-container {
-  margin-top: 2rem;
+  margin-top: 2rem
 }
 
 .modules-list {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: 1rem
 }
 
 .module-card {
   padding: 1rem 1.5rem;
   border-radius: 8px;
   background: #1272a8;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
   color: #f7f4ee;
   font-family: "Beau", Georgia, serif;
-  font-size: 1.5rem;
+  font-size: 1.5rem
 }
 
 .project-card {
@@ -671,57 +706,58 @@ main {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
   gap: 4.5rem;
-  margin: 2rem 0 4.5rem;
+  margin: 2rem 0 4.5rem
 }
 
-.project-card > .image-card {
-  align-self: center;
-  min-width: 0;
+.project-card>.image-card {
+  align-self: center
 }
 
 .project-info ul {
   margin-bottom: 1.25rem;
-  gap: 0.65rem;
+  gap: .65rem
 }
 
 .demo-credentials {
   display: block;
-  margin: 0 0 0.75rem 1.25rem;
+  margin: 0 0 .75rem 1.25rem
 }
 
 .project-preview-img {
-  width: 100%;
-  height: auto;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .1)
 }
 
 .skills-single-column,
 .skill-category {
   display: flex;
-  flex-direction: column;
+  flex-direction: column
 }
 
 .skills-single-column {
   gap: 3rem;
-  margin-top: 2rem;
+  margin-top: 2rem
+}
+
+.skills-intro {
+  margin-bottom: 1.5rem
 }
 
 .skill-category {
-  gap: 1rem;
+  gap: 1rem
 }
 
 .futuro-section {
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
-  font-size: 1.125rem;
+  gap: 1.25rem
 }
 
-@media (max-width: 59.375rem) {
+@media(max-width: 59.375rem) {
+
   .periodismo-grid,
   .modules-container,
   .project-card {
     grid-template-columns: minmax(0, 1fr);
-    gap: 2.5rem;
+    gap: 2.5rem
   }
 }
